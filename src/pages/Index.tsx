@@ -58,12 +58,11 @@ const Index = () => (
         <h1 className="mt-6 max-w-3xl text-5xl text-white sm:text-6xl md:text-7xl [text-shadow:0_2px_14px_rgb(0_0_0/0.45)]">
           <span className="brush-underline">Real-World</span> <span className="whitespace-nowrap">Self-Defence</span> Training
         </h1>
-        {/* White like the heading (11-25). "burn fat, support weight loss" back in orange (Lee 12-15), a touch
-            brighter than the brand orange so it stands out on the dark brick like his mockup */}
+        {/* All one shade of white, like the heading (11-25). "burn fat, support weight loss" was orange 12-15,
+            now plain white like the rest of the sentence (Lee 12-17) */}
         <p className="mt-6 max-w-xl text-lg md:text-xl text-white leading-relaxed [text-shadow:0_1px_8px_rgb(0_0_0/0.5)]">
-          Practical MMA based self-defence training designed to build your confidence,{" "}
-          <span className="font-bold text-[hsl(20_100%_58%)]">burn fat, support weight loss</span> and teach you skills that can
-          make a real difference.
+          Practical MMA based self-defence training designed to build your confidence, burn fat, support weight loss and
+          teach you skills that can make a real difference.
         </p>
         <p className="mt-3 font-semibold text-white [text-shadow:0_1px_8px_rgb(0_0_0/0.5)]">
           No experience needed. All fitness levels welcome.
